@@ -1,0 +1,163 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793812605.983358   20188 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793812611.714966   20188 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO:     Started server process [30248]
+INFO:     Waiting for application startup.
+I0000 00:00:1793812619.289952   20188 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50665 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50672 - "GET /v1/models HTTP/1.1" 404 Not Found
+I0000 00:00:1793812650.151466    7136 service.cc:154] XLA service 0x2802f7be7d0 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1793812650.151543    7136 service.cc:170]   StreamExecutor [0]: Host, Default Version (Driver: 0.0.0; Runtime: 0.0.0; Toolkit: 0.0.0; DNN: 0.0.0)
+I0000 00:00:1793812650.268619    7136 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1793812651.311699    7136 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+INFO:     127.0.0.1:50681 - "POST /api/predict HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50683 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50683 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50690 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50690 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50697 - "GET /uploads/919ff934-2a40-4683-b052-ac206da399ca.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50698 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50700 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50701 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50703 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50706 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50714 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50714 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50723 - "GET /uploads/919ff934-2a40-4683-b052-ac206da399ca.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50724 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50725 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50727 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50729 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50730 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50730 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50735 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50736 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50737 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50739 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50749 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50749 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50759 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50759 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50763 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50763 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50771 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50771 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50774 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50774 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50777 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50777 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50780 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50780 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50783 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50783 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50790 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50790 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50793 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50793 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50800 - "GET /uploads/919ff934-2a40-4683-b052-ac206da399ca.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50801 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50803 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50804 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50806 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50812 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50814 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50815 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50816 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50816 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50822 - "DELETE /api/scans/e248789a-a4f0-4224-b7c4-4b45acaefcd0 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:50824 - "GET /api/scans/?page=1&page_size=15 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50828 - "GET /uploads/21f70fac-cf7c-40b7-a492-4bd3fe3688d0.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50830 - "GET /uploads/25941130-d7cc-4fca-909e-b14662ee6dda.jpg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50833 - "GET /uploads/ba35c2b1-d775-4f00-8b12-d79adef9e426.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50834 - "GET /uploads/72b7074a-8e91-4497-b0a8-78e773fadc0d.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50836 - "GET /uploads/a5a43375-7a03-4f46-88f8-d135e85aecca.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50835 - "GET /uploads/668cafac-c20e-4cfd-ba04-1f012eb444f3.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50839 - "GET /uploads/5a42a810-87cf-4c04-8691-50b4efdfc9a3.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50840 - "GET /uploads/ed14f06e-e7a9-42d5-8c73-fe2ed6d24c4d.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50842 - "GET /uploads/96c436e2-6d12-4ece-8937-84c678c76fa5.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50844 - "GET /uploads/e3af3aae-14d2-4ed5-95d5-3002c7f85ddc.jpeg HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50849 - "GET /uploads/bdbce192-a6d4-4485-a70e-bbfd57596c62.webp HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50847 - "GET /uploads/cea8dda1-dc2f-4a4d-ac8e-33acfd758b1e.webp HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50851 - "GET /uploads/36327abb-3c6b-40ef-934a-c5bd11cac1a9.webp HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50853 - "GET /uploads/f2925bef-8e69-4766-b5d5-844be7f158c2.webp HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50854 - "GET /uploads/7d307e18-f776-4033-bfcb-ef78a0716a00.webp HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50856 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50856 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50862 - "POST /api/predict HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50864 - "GET /uploads/be6979a6-8e20-42f3-88fa-3c7f8b722ff6_gradcam.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50865 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50865 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50878 - "POST /api/predict HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50885 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50885 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50887 - "GET /uploads/26fde699-ba6d-4622-9896-d21bc3ee5b53_gradcam.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50892 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50892 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50895 - "POST /api/predict HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50902 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50904 - "GET /uploads/31e36a8f-6fec-49da-9ce6-5d126086d7a9_gradcam.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50908 - "GET /uploads/31e36a8f-6fec-49da-9ce6-5d126086d7a9_gradcam.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50910 - "GET /uploads/31e36a8f-6fec-49da-9ce6-5d126086d7a9_gradcam.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50913 - "GET /uploads/31e36a8f-6fec-49da-9ce6-5d126086d7a9.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50916 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50917 - "POST /api/explanation/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50919 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50919 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50923 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50923 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50927 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50927 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50930 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50930 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50934 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50934 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50945 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50945 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50948 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50948 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50963 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50963 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50966 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50966 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50970 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50970 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50973 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50973 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50980 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50980 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50984 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50984 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50987 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50987 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50991 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51015 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51015 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51046 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51046 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51049 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51049 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51052 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51052 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51056 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51056 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51100 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51100 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51137 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51137 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51271 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51271 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51378 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51378 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51424 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51424 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51474 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51474 - "GET /v1/models HTTP/1.1" 404 Not Found
+^C

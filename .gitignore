@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+
+# Model files (large binary)
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+model/*.bin
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

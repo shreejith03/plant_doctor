@@ -1,0 +1,48 @@
+version: '3.9'
+
+# ═══════════════════════════════════════════════════════════
+#  Plant Doctor — Docker Compose
+#  Development:  docker compose up
+#  Production:   docker compose -f docker-compose.yml up --build
+# ═══════════════════════════════════════════════════════════
+
+services:
+  # ── FastAPI backend ──────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - backend/.env          # GROQ_API_KEY, ADMIN_EMAIL, ADMIN_PASSWORD, etc.
+    environment:
+      - DATABASE_URL=sqlite:///./plant_doctor.db
+      - CORS_ORIGINS=http://localhost,http://frontend
+    volumes:
+      - ./backend/uploads:/app/backend/uploads   # Persist uploaded images
+      - ./backend/plant_doctor.db:/app/backend/plant_doctor.db  # Persist DB
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s     # TF model load takes ~30s
+    restart: unless-stopped
+
+  # ── React frontend (nginx in production) ─────────────────
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+# Named volumes for data persistence
+volumes:
+  uploads:
+  db:
